@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Bug Report Extension",
+  "version": "1.0",
+  "description": "A bug reporting tool that captures the current tab's state.",
+  "permissions": ["activeTab"],
+  "action": {
+    "default_popup": "index.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"]
+    }
+  ],
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}
