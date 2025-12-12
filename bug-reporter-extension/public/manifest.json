@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "Bug Reporter",
+  "version": "1.0",
+  "description": "A bug reporting tool that captures the current tab's state.",
+  "permissions": ["activeTab", "clipboardWrite", "tabs"],
+  "action": {
+    "default_popup": "index.html",
+    "default_icon": "icon.png"
+  },
+  "background": {
+    "service_worker": "assets/background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["assets/content.js"]
+    }
+  ],
+  "icons": {
+    "16": "icon.png",
+    "48": "icon.png",
+    "128": "icon.png"
+  }
+}
