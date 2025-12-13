@@ -3,7 +3,8 @@
   "name": "Bug Report Extension",
   "version": "1.0",
   "description": "A bug reporting tool that captures the current tab's state.",
-  "permissions": ["activeTab"],
+  "permissions": ["activeTab", "clipboardWrite"],
+  "host_permissions": ["<all_urls>"],
   "action": {
     "default_popup": "index.html"
   },

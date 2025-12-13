@@ -2,19 +2,59 @@
   font-family: sans-serif;
   text-align: center;
   padding: 1rem;
+  width: 400px;
 }
 
 textarea {
   width: 100%;
   height: 100px;
   margin-bottom: 1rem;
+  box-sizing: border-box;
 }
 
 button {
-  margin: 0.5rem;
+  margin: 0.25rem;
 }
 
 img {
   max-width: 100%;
   height: auto;
+  margin-top: 1rem;
+  border: 1px solid #ccc;
+}
+
+.logs-container, .network-container {
+  text-align: left;
+  margin-top: 1rem;
+  max-height: 150px;
+  overflow-y: auto;
+  border: 1px solid #eee;
+  padding: 0.5rem;
+  background-color: #f9f9f9;
+}
+
+.error {
+  color: red;
+}
+
+h3 {
+  margin-top: 0;
+  font-size: 1rem;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.8rem;
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 4px;
+  text-align: left;
+  word-break: break-all;
+}
+
+th {
+  background-color: #f2f2f2;
 }
